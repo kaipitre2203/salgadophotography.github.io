@@ -5,7 +5,7 @@ window.SITE_DATA = {
     "title": "Kai Salgado Photography",
     "tagline": "People, places and the moments in between.",
     "location": "Bern, Switzerland",
-    "email": "salgado.photography@icloud.com",
+    "email": "salgado.photography@yahoo.com",
     "instagram": "https://www.instagram.com/kai.pitre.sgd/",
     "linkedin": "",
     "about": [
@@ -31,7 +31,8 @@ window.SITE_DATA = {
       "src640": "assets/images/about/kai-about-640.webp",
       "src1100": "assets/images/about/kai-about-1100.webp",
       "src1800": "assets/images/about/kai-about-1365.webp"
-    }
+    },
+    "phone": "+41 76 232 05 78"
   },
   "categoryOrder": [
     "people",

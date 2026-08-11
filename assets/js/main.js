@@ -208,6 +208,7 @@
   if (contactDetails) {
     setCurrentNav();
     const links = [{label:data.site.email, href:`mailto:${data.site.email}`}];
+    if (data.site.phone) links.push({label:data.site.phone, href:`tel:${data.site.phone.replace(/[^+\d]/g, '')}`});
     if (data.site.instagram) links.push({label:`Instagram · ${data.site.instagramHandle || '@kai.pitre.sgd'}`, href:data.site.instagram, icon:'instagram'});
     if (data.site.linkedin) links.push({label:'LinkedIn', href:data.site.linkedin});
     links.forEach(link => {
