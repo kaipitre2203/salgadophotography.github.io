@@ -37,6 +37,7 @@ window.SITE_DATA = {
   "categoryOrder": [
     "people",
     "landscape",
+    "water",
     "street",
     "wildlife",
     "events"
@@ -1290,6 +1291,146 @@ window.SITE_DATA = {
         "src640": "assets/images/events/dscf5352-2-640.webp",
         "src1100": "assets/images/events/dscf5352-2-1100.webp",
         "src1800": "assets/images/events/dscf5352-2-1800.webp"
+      }
+    },
+    "water": {
+      "title": "Water",
+      "description": "Movement, texture and light across water.",
+      "hero": {
+        "source": "DSCF1492-3.jpg",
+        "alt": "Abstract long-exposure swirl of turquoise ocean water",
+        "layout": "full",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/water/dscf1492-3-640.webp",
+        "src1100": "assets/images/water/dscf1492-3-1100.webp",
+        "src1800": "assets/images/water/dscf1492-3-1800.webp"
+      },
+      "images": [
+        {
+          "source": "DSCF5286.jpg",
+          "alt": "Long-exposure study of pale blue waves and flowing water",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/water/dscf5286-640.webp",
+          "src1100": "assets/images/water/dscf5286-1100.webp",
+          "src1800": "assets/images/water/dscf5286-1365.webp"
+        },
+        {
+          "source": "DSCF1492-3.jpg",
+          "alt": "Abstract long-exposure swirl of turquoise ocean water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf1492-3-640.webp",
+          "src1100": "assets/images/water/dscf1492-3-1100.webp",
+          "src1800": "assets/images/water/dscf1492-3-1800.webp"
+        },
+        {
+          "source": "DSCF5200.jpg",
+          "alt": "Soft diagonal streaks of reflected light across deep blue water",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/water/dscf5200-640.webp",
+          "src1100": "assets/images/water/dscf5200-1100.webp",
+          "src1800": "assets/images/water/dscf5200-1365.webp"
+        },
+        {
+          "source": "DSCF4814.jpg",
+          "alt": "Long-exposure study of a bright wave moving across blue water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf4814-640.webp",
+          "src1100": "assets/images/water/dscf4814-1100.webp",
+          "src1800": "assets/images/water/dscf4814-1800.webp"
+        },
+        {
+          "source": "DSCF5308-3.jpg",
+          "alt": "Two swimmers crossing a wide expanse of clear blue water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf5308-3-640.webp",
+          "src1100": "assets/images/water/dscf5308-3-1100.webp",
+          "src1800": "assets/images/water/dscf5308-3-1800.webp"
+        },
+        {
+          "source": "DSCF6567.jpg",
+          "alt": "Warm sunset reflections moving across dark blue water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf6567-640.webp",
+          "src1100": "assets/images/water/dscf6567-1100.webp",
+          "src1800": "assets/images/water/dscf6567-1800.webp"
+        },
+        {
+          "source": "DSCF9503.jpg",
+          "alt": "Abstract reflections and warm light shimmering across dark water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf9503-640.webp",
+          "src1100": "assets/images/water/dscf9503-1100.webp",
+          "src1800": "assets/images/water/dscf9503-1800.webp"
+        },
+        {
+          "source": "DSCF4816(1).jpg",
+          "alt": "Long-exposure texture of fast-moving blue water",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/water/dscf4816-1-640.webp",
+          "src1100": "assets/images/water/dscf4816-1-1100.webp",
+          "src1800": "assets/images/water/dscf4816-1-1800.webp"
+        }
+      ],
+      "heroDesktop": {
+        "source": "DSCF1492-3.jpg",
+        "alt": "Abstract long-exposure swirl of turquoise ocean water",
+        "layout": "full",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/water/dscf1492-3-640.webp",
+        "src1100": "assets/images/water/dscf1492-3-1100.webp",
+        "src1800": "assets/images/water/dscf1492-3-1800.webp"
+      },
+      "heroMobile": {
+        "source": "DSCF1492-3.jpg",
+        "alt": "Abstract long-exposure swirl of turquoise ocean water",
+        "layout": "full",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/water/dscf1492-3-640.webp",
+        "src1100": "assets/images/water/dscf1492-3-1100.webp",
+        "src1800": "assets/images/water/dscf1492-3-1800.webp"
+      },
+      "heroPositionDesktop": "center",
+      "heroPositionMobile": "center",
+      "cover": {
+        "source": "DSCF1492-3.jpg",
+        "alt": "Abstract long-exposure swirl of turquoise ocean water",
+        "layout": "full",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/water/dscf1492-3-640.webp",
+        "src1100": "assets/images/water/dscf1492-3-1100.webp",
+        "src1800": "assets/images/water/dscf1492-3-1800.webp"
       }
     }
   }
