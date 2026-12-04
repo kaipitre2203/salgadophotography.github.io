@@ -9,9 +9,9 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="Photography portfolio of Kai Salgado Photography.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261204-gallery-curation">
-  <script defer src="assets/js/site-data.js?v=20261204-gallery-curation"></script>
-  <script defer src="assets/js/main.js?v=20261204-gallery-curation"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261204-editorial">
+  <script defer src="assets/js/site-data.js?v=20261204-editorial"></script>
+  <script defer src="assets/js/main.js?v=20261204-editorial"></script>
 </head>
 <body class="page-gallery">
 
@@ -38,12 +38,19 @@
     <div class="gallery-hero__media" data-gallery-hero-media></div>
     <div class="gallery-hero__shade"></div>
     <div class="gallery-hero__content">
-      <p class="eyebrow">Portfolio</p>
+      <p class="eyebrow" data-gallery-kicker>Portfolio</p>
       <h1 data-gallery-title>Gallery</h1>
       <p data-gallery-description></p>
     </div>
   </section>
-  <section class="gallery-content" aria-label="Photo gallery">
+  <div class="gallery-toolbar">
+    <p class="gallery-toolbar__count" data-gallery-count></p>
+    <div class="gallery-view" role="group" aria-label="Gallery view">
+      <button type="button" data-gallery-view="compact" aria-pressed="true">Contact sheet</button>
+      <button type="button" data-gallery-view="large" aria-pressed="false">Gallery view</button>
+    </div>
+  </div>
+  <section class="gallery-content is-compact" aria-label="Photo gallery">
     <div class="gallery-rows" data-gallery-rows></div>
   </section>
   <nav class="next-project" aria-label="Next project" data-next-project></nav>
