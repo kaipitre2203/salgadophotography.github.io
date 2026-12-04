@@ -1,6 +1,6 @@
 # AGENTS.md — Salgado Photography
 
-Diese verbindlichen Projektregeln gelten für sämtliche KI-Agenten und automatisierten Änderungen im gesamten Repository. Lies sie vor jeder Aufgabe. Abweichungen erfordern eine ausdrückliche, auf die konkrete Änderung bezogene Zustimmung des Website-Eigentümers. Eine allgemeine Arbeitsanweisung oder die Erlaubnis zur Vorbereitung ist keine Veröffentlichungsfreigabe.
+Diese verbindlichen Projektregeln gelten für sämtliche KI-Agenten und automatisierten Änderungen im gesamten Repository. Lies sie vor jeder Aufgabe. Abweichungen erfordern eine ausdrückliche, auf die konkrete Änderung bezogene Zustimmung des Website-Eigentümers. Für ausdrücklich beauftragte Website-Änderungen gilt die dauerhafte Veröffentlichungsfreigabe gemäss Abschnitt 7; sie erweitert nicht den Auftragsumfang.
 
 ## 1. Auftragsumfang
 
@@ -47,7 +47,7 @@ Diese verbindlichen Projektregeln gelten für sämtliche KI-Agenten und automati
 ## 7. Freigabe und Veröffentlichung
 
 - Bereite Änderungen auf einem separaten, nicht für die Live-Website genutzten Arbeitsbranch vor. Prüfe vor jeder Veröffentlichung die Deployment-Konfiguration; wenn eine sichere Vorschau nicht gewährleistet ist, arbeite lokal.
-- Kein direkter Commit oder Push auf main oder einen anderen Produktionsbranch, kein Merge, kein Deployment, kein Release und kein Anstossen einer Veröffentlichung ohne ausdrückliche Zustimmung des Eigentümers zur konkreten geprüften Änderung.
-- Lege die Änderungen zur Prüfung vor (Diff oder Entwurfs-Pull-Request, Zusammenfassung, betroffene Dateien, Testergebnisse und gegebenenfalls Vorschau). Ein Arbeitsauftrag ist keine Freigabe zur Veröffentlichung.
-- Warte auf die ausdrückliche Freigabe des Eigentümers. Ändert sich der geprüfte Stand wesentlich, hole erneut Zustimmung ein.
-- Ohne Freigabe bleibt die Live-Website optisch, inhaltlich und technisch unverändert.
+- Der Eigentümer hat am 4. Dezember 2026 eine dauerhafte Freigabe zur Veröffentlichung ausdrücklich beauftragter Website-Änderungen erteilt. Nach Prüfung darf der Agent diese Änderungen selbstständig in main übernehmen und das GitHub-Pages-Deployment auslösen bzw. bestätigen, ohne erneut um Zustimmung zu bitten.
+- Diese Freigabe erlaubt keine eigenmächtigen Änderungen, keine Änderungen ausserhalb des konkreten Auftrags und keine Umgehung der übrigen Projektregeln. Bei unklarem oder wesentlich erweitertem Umfang ist vor der Umsetzung eine ausdrückliche Zustimmung erforderlich.
+- Prüfe den vollständigen Diff vor der Übernahme, veröffentliche ausschliesslich den geprüften beauftragten Stand und kontrolliere den Deployment-Status. Berichte anschliessend über Änderungen, Prüfungen und verbleibende Einschränkungen.
+- Eine ausdrücklich verlangte Vorschau ohne Veröffentlichung, ein Widerruf der Freigabe oder eine andere konkrete Einschränkung hat Vorrang.
