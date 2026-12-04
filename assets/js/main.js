@@ -56,7 +56,7 @@
   const projectGrid = qs('[data-project-grid]');
   if (projectGrid) {
     const homeHero = qs('[data-home-hero-media]');
-    const homeCategory = data.categories.landscape;
+    const homeCategory = data.homeHero || data.categories.landscape;
     setResponsiveHero(homeHero, homeCategory.heroDesktop, homeCategory.heroMobile, homeCategory.heroPositionDesktop, homeCategory.heroPositionMobile);
 
     qs('[data-work-count]').textContent = `${data.categoryOrder.reduce((sum, key) => sum + data.categories[key].images.length, 0)} photographs · ${data.categoryOrder.length} collections`;
