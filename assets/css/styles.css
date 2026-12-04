@@ -497,7 +497,7 @@ img { max-width: 100%; display: block; }
 .work-index .section-intro .eyebrow { margin: 0; color: var(--muted); }
 .work-index .section-intro h2 { font-size: clamp(24px, 3vw, 38px); }
 .work-count { color: var(--muted); font-size: 12px; margin: 0 0 0 auto; }
-.page-home .project-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 1.3vw, 20px); }
+.page-home .project-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(10px, 1.3vw, 20px); }
 .page-home .project-card:nth-child(n) { grid-column: auto; aspect-ratio: auto; overflow: visible; background: transparent; }
 .page-home .project-card__media { position: relative; inset: auto; aspect-ratio: 2 / 3; overflow: hidden; }
 .page-home .project-card::after { display: none; }
@@ -575,4 +575,12 @@ img { max-width: 100%; display: block; }
   .about-layout__image { max-width: 280px; }
   .contact-page { padding-bottom: 40px; }
   .contact-page__details { margin-top: 22px; }
+}
+
+/* Centre the seventh collection on smaller screens without stretching its cover. */
+@media (min-width: 761px) and (max-width: 1100px) {
+  .page-home .project-card:nth-child(7):last-child { grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .page-home .project-card:nth-child(7):last-child { grid-column: 1 / -1; width: calc((100% - 18px) / 2); justify-self: center; }
 }
