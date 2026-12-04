@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "tagline": "People, places and the moments in between.",
     "location": "Bern, Switzerland",
     "email": "salgado.photography@yahoo.com",
-    "instagram": "https://www.instagram.com/kai.pitre.sgd/",
+    "instagram": "https://www.instagram.com/pitre.sgd.visuals/",
     "linkedin": "",
     "about": [
       "Hallo und herzlich willkommen auf meiner Website!",
@@ -22,7 +22,7 @@ window.SITE_DATA = {
       "Ich freue mich darauf, von dir oder euch zu hören.",
       "Kai"
     ],
-    "instagramHandle": "@kai.pitre.sgd",
+    "instagramHandle": "@pitre.sgd.visuals",
     "aboutImage": {
       "source": "Hochzeit-87.jpg",
       "alt": "Portrait of Kai Pitre Salgado at an outdoor event",
