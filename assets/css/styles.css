@@ -347,8 +347,9 @@ img { max-width: 100%; display: block; }
 .page-home .project-card:nth-child(1) { grid-column: 1 / span 2; }
 .page-home .project-card:nth-child(2) { grid-column: 3 / span 2; }
 .page-home .project-card:nth-child(3) { grid-column: 5 / span 2; }
-.page-home .project-card:nth-child(4) { grid-column: 2 / span 2; }
-.page-home .project-card:nth-child(5) { grid-column: 4 / span 2; }
+.page-home .project-card:nth-child(4) { grid-column: 1 / span 2; }
+.page-home .project-card:nth-child(5) { grid-column: 3 / span 2; }
+.page-home .project-card:nth-child(6) { grid-column: 5 / span 2; }
 
 .page-home .project-card:nth-child(n) {
   width: 100%;
@@ -385,11 +386,6 @@ img { max-width: 100%; display: block; }
   }
   .page-home .project-card:nth-child(n) {
     grid-column: auto;
-  }
-  .page-home .project-card:nth-child(5) {
-    grid-column: 1 / -1;
-    width: calc((100% - clamp(18px, 2.3vw, 34px)) / 2);
-    justify-self: center;
   }
 }
 
