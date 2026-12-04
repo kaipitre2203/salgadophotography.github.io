@@ -40,7 +40,8 @@ window.SITE_DATA = {
     "water",
     "street",
     "architecture",
-    "wildlife"
+    "wildlife",
+    "food"
   ],
   "categories": {
     "people": {
@@ -233,6 +234,30 @@ window.SITE_DATA = {
           "src640": "assets/images/street/img-1615-640.webp",
           "src1100": "assets/images/street/img-1615-1100.webp",
           "src1800": "assets/images/street/img-1615-1800.webp"
+        },
+        {
+          "source": "DSCF8999.jpg",
+          "alt": "Portrait of a seated man in a graffiti-covered doorway",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/people/dscf8999-640.webp",
+          "src1100": "assets/images/people/dscf8999-1100.webp",
+          "src1800": "assets/images/people/dscf8999-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF4859.jpg",
+          "alt": "Two people overlooking a city bridge in warm sunset light",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/people/dscf4859-640.webp",
+          "src1100": "assets/images/people/dscf4859-1100.webp",
+          "src1800": "assets/images/people/dscf4859-1365.webp",
+          "src1800Width": 1365
         }
       ],
       "heroDesktop": {
@@ -428,6 +453,18 @@ window.SITE_DATA = {
           "src640": "assets/images/street/dscf6200-3-640.webp",
           "src1100": "assets/images/street/dscf6200-3-1100.webp",
           "src1800": "assets/images/street/dscf6200-3-1365.webp"
+        },
+        {
+          "source": "DSCF4402.jpg",
+          "alt": "A person sitting on a stone jetty beside a lake and mountains",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2047,
+          "height": 1405,
+          "src640": "assets/images/landscape/dscf4402-640.webp",
+          "src1100": "assets/images/landscape/dscf4402-1100.webp",
+          "src1800": "assets/images/landscape/dscf4402-1800.webp",
+          "src1800Width": 1800
         }
       ],
       "heroDesktop": {
@@ -689,6 +726,42 @@ window.SITE_DATA = {
           "src640": "assets/images/street/dscf4500-640.webp",
           "src1100": "assets/images/street/dscf4500-1100.webp",
           "src1800": "assets/images/street/dscf4500-1800.webp"
+        },
+        {
+          "source": "DSCF5224.jpg",
+          "alt": "A person walking across a footbridge above blue water, viewed through a lattice",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2047,
+          "height": 1365,
+          "src640": "assets/images/street/dscf5224-640.webp",
+          "src1100": "assets/images/street/dscf5224-1100.webp",
+          "src1800": "assets/images/street/dscf5224-1800.webp",
+          "src1800Width": 1800
+        },
+        {
+          "source": "DSCF5374.jpg",
+          "alt": "Blurred silhouettes of two people against a cathedral spire at sunset",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1638,
+          "height": 2048,
+          "src640": "assets/images/street/dscf5374-640.webp",
+          "src1100": "assets/images/street/dscf5374-1100.webp",
+          "src1800": "assets/images/street/dscf5374-1638.webp",
+          "src1800Width": 1638
+        },
+        {
+          "source": "DSCF5738.jpg",
+          "alt": "Two people walking through warmly illuminated arcades at night",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1348,
+          "height": 2048,
+          "src640": "assets/images/street/dscf5738-640.webp",
+          "src1100": "assets/images/street/dscf5738-1100.webp",
+          "src1800": "assets/images/street/dscf5738-1348.webp",
+          "src1800Width": 1348
         }
       ],
       "heroDesktop": {
@@ -1197,6 +1270,66 @@ window.SITE_DATA = {
           "src640": "assets/images/street/dscf4999-3-640.webp",
           "src1100": "assets/images/street/dscf4999-3-1100.webp",
           "src1800": "assets/images/street/dscf4999-3-1800.webp"
+        },
+        {
+          "source": "DSCF5606.jpg",
+          "alt": "Curved modern glass facade in warm evening light",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/architecture/dscf5606-640.webp",
+          "src1100": "assets/images/architecture/dscf5606-1100.webp",
+          "src1800": "assets/images/architecture/dscf5606-1800.webp",
+          "src1800Width": 1800
+        },
+        {
+          "source": "DSCF5993-2.jpg",
+          "alt": "Bern cathedral framed by golden autumn foliage",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/architecture/dscf5993-2-640.webp",
+          "src1100": "assets/images/architecture/dscf5993-2-1100.webp",
+          "src1800": "assets/images/architecture/dscf5993-2-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF8765.jpg",
+          "alt": "A historic suspension bridge and city buildings in soft daylight",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/architecture/dscf8765-640.webp",
+          "src1100": "assets/images/architecture/dscf8765-1100.webp",
+          "src1800": "assets/images/architecture/dscf8765-1800.webp",
+          "src1800Width": 1800
+        },
+        {
+          "source": "DSCF9543.jpg",
+          "alt": "Illuminated parliament building reflected in water with intentional motion blur",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1536,
+          "height": 2048,
+          "src640": "assets/images/architecture/dscf9543-640.webp",
+          "src1100": "assets/images/architecture/dscf9543-1100.webp",
+          "src1800": "assets/images/architecture/dscf9543-1536.webp",
+          "src1800Width": 1536
+        },
+        {
+          "source": "millenium-2.jpg",
+          "alt": "A symmetrical view along a footbridge towards a domed cathedral",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/architecture/millenium-2-640.webp",
+          "src1100": "assets/images/architecture/millenium-2-1100.webp",
+          "src1800": "assets/images/architecture/millenium-2-1800.webp",
+          "src1800Width": 1800
         }
       ],
       "heroDesktop": {
@@ -1233,6 +1366,146 @@ window.SITE_DATA = {
         "src640": "assets/images/street/dscf1046-640.webp",
         "src1100": "assets/images/street/dscf1046-1100.webp",
         "src1800": "assets/images/street/dscf1046-1365.webp"
+      }
+    },
+    "food": {
+      "title": "Food & Drink",
+      "description": "Food, coffee and the people and details behind them.",
+      "hero": {
+        "source": "DSCF4119.jpg",
+        "alt": "A baker caramelising the tops of pastries with a heated iron",
+        "layout": "auto",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/food/dscf4119-640.webp",
+        "src1100": "assets/images/food/dscf4119-1100.webp",
+        "src1800": "assets/images/food/dscf4119-1800.webp",
+        "src1800Width": 1800
+      },
+      "images": [
+        {
+          "source": "DSCF4119.jpg",
+          "alt": "A baker caramelising the tops of pastries with a heated iron",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/food/dscf4119-640.webp",
+          "src1100": "assets/images/food/dscf4119-1100.webp",
+          "src1800": "assets/images/food/dscf4119-1800.webp",
+          "src1800Width": 1800
+        },
+        {
+          "source": "DSCF4146.jpg",
+          "alt": "A stack of small smoked salmon sandwiches",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/food/dscf4146-640.webp",
+          "src1100": "assets/images/food/dscf4146-1100.webp",
+          "src1800": "assets/images/food/dscf4146-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF8504.jpg",
+          "alt": "A bag of coffee next to a portafilter and espresso machine",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/food/dscf8504-640.webp",
+          "src1100": "assets/images/food/dscf8504-1100.webp",
+          "src1800": "assets/images/food/dscf8504-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF3972.jpg",
+          "alt": "Gloved hands cutting pastries on a wooden work surface",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/food/dscf3972-640.webp",
+          "src1100": "assets/images/food/dscf3972-1100.webp",
+          "src1800": "assets/images/food/dscf3972-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF3948.jpg",
+          "alt": "Golden savoury pastries topped with green herbs",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/food/dscf3948-640.webp",
+          "src1100": "assets/images/food/dscf3948-1100.webp",
+          "src1800": "assets/images/food/dscf3948-1800.webp",
+          "src1800Width": 1800
+        },
+        {
+          "source": "DSCF4036.jpg",
+          "alt": "A hand holding cherries above a colourful market fruit display",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/food/dscf4036-640.webp",
+          "src1100": "assets/images/food/dscf4036-1100.webp",
+          "src1800": "assets/images/food/dscf4036-1365.webp",
+          "src1800Width": 1365
+        },
+        {
+          "source": "DSCF9946.jpg",
+          "alt": "A cheeseburger and fries with sauces on a marble table",
+          "layout": "auto",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/food/dscf9946-640.webp",
+          "src1100": "assets/images/food/dscf9946-1100.webp",
+          "src1800": "assets/images/food/dscf9946-1800.webp",
+          "src1800Width": 1800
+        }
+      ],
+      "heroDesktop": {
+        "source": "DSCF4119.jpg",
+        "alt": "A baker caramelising the tops of pastries with a heated iron",
+        "layout": "auto",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/food/dscf4119-640.webp",
+        "src1100": "assets/images/food/dscf4119-1100.webp",
+        "src1800": "assets/images/food/dscf4119-1800.webp",
+        "src1800Width": 1800
+      },
+      "heroMobile": {
+        "source": "DSCF4119.jpg",
+        "alt": "A baker caramelising the tops of pastries with a heated iron",
+        "layout": "auto",
+        "orientation": "landscape",
+        "width": 2048,
+        "height": 1365,
+        "src640": "assets/images/food/dscf4119-640.webp",
+        "src1100": "assets/images/food/dscf4119-1100.webp",
+        "src1800": "assets/images/food/dscf4119-1800.webp",
+        "src1800Width": 1800
+      },
+      "heroPositionDesktop": "center",
+      "heroPositionMobile": "center",
+      "cover": {
+        "source": "DSCF4146.jpg",
+        "alt": "A stack of small smoked salmon sandwiches",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1365,
+        "height": 2048,
+        "src640": "assets/images/food/dscf4146-640.webp",
+        "src1100": "assets/images/food/dscf4146-1100.webp",
+        "src1800": "assets/images/food/dscf4146-1365.webp",
+        "src1800Width": 1365
       }
     }
   },
