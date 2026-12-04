@@ -59,7 +59,8 @@
     const homeCategory = data.categories.landscape;
     setResponsiveHero(homeHero, homeCategory.heroDesktop, homeCategory.heroMobile, homeCategory.heroPositionDesktop, homeCategory.heroPositionMobile);
 
-    data.categoryOrder.forEach(key => {
+    qs('[data-work-count]').textContent = `${data.categoryOrder.reduce((sum, key) => sum + data.categories[key].images.length, 0)} photographs · ${data.categoryOrder.length} collections`;
+    data.categoryOrder.forEach((key, index) => {
       const cat = data.categories[key];
       const article = document.createElement('a');
       article.className = 'project-card reveal';
@@ -70,11 +71,11 @@
       article.innerHTML = `
         <picture class="project-card__media">
           <source media="(max-width: 760px)" srcset="${mobileHero.src640} 640w, ${mobileHero.src1100} 1100w" sizes="100vw">
-          <img src="${desktopHero.src1100}" srcset="${imgSet(desktopHero)}" sizes="(max-width: 760px) 100vw, 55vw" alt="${desktopHero.alt}" loading="lazy" decoding="async">
+          <img src="${desktopHero.src1100}" srcset="${imgSet(desktopHero)}" sizes="(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 17vw" alt="${desktopHero.alt}" loading="lazy" decoding="async">
         </picture>
         <div class="project-card__content">
-          <h3>${cat.title}</h3>
-          <p>${cat.description}</p>
+          <span class="project-card__index">${String(index + 1).padStart(2, "0")} / ${String(cat.images.length).padStart(2, "0")} frames</span>
+          <h3>${cat.title} <span aria-hidden="true">↗</span></h3>
         </div>`;
       projectGrid.append(article);
     });
@@ -125,6 +126,15 @@
 
     const rowsRoot = qs('[data-gallery-rows]');
     const galleryContent = rowsRoot.closest('.gallery-content');
+    qs('[data-gallery-kicker]').textContent = `Collection ${String(data.categoryOrder.indexOf(category) + 1).padStart(2, '0')} / ${String(data.categoryOrder.length).padStart(2, '0')}`;
+    qs('[data-gallery-count]').textContent = `${galleryImages.length} photographs · Select any image to enlarge`;
+    const viewButtons = qsa('[data-gallery-view]');
+    function setGalleryView(compact) {
+      galleryContent.classList.toggle('is-compact', compact);
+      viewButtons.forEach(button => button.setAttribute('aria-pressed', String((button.dataset.galleryView === 'compact') === compact)));
+      qsa('.gallery-item img', galleryContent).forEach(img => img.sizes = compact ? '(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw' : '(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw');
+    }
+    viewButtons.forEach(button => button.addEventListener('click', () => setGalleryView(button.dataset.galleryView === 'compact')));
     if (category === 'people' && galleryImages.length >= 2) {
       const featuredPeople = document.createElement('div');
       featuredPeople.className = 'gallery-featured-people';
@@ -135,6 +145,7 @@
       galleryImages.forEach((image, index) => rowsRoot.append(makePhoto(image, index)));
     }
 
+    setGalleryView(true);
     const currentIndex = data.categoryOrder.indexOf(category);
     const nextKey = data.categoryOrder[(currentIndex + 1) % data.categoryOrder.length];
     const nextCat = data.categories[nextKey];
