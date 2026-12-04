@@ -39,6 +39,7 @@ window.SITE_DATA = {
     "landscape",
     "water",
     "street",
+    "architecture",
     "wildlife"
   ],
   "categories": {
@@ -210,6 +211,28 @@ window.SITE_DATA = {
           "src640": "assets/images/people/dscf3626-2-640.webp",
           "src1100": "assets/images/people/dscf3626-2-1100.webp",
           "src1800": "assets/images/people/dscf3626-2-1800.webp"
+        },
+        {
+          "source": "DSCF7335-2.jpg",
+          "alt": "Street portrait of a stylish man in a grand arcade",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/dscf7335-2-640.webp",
+          "src1100": "assets/images/street/dscf7335-2-1100.webp",
+          "src1800": "assets/images/street/dscf7335-2-1800.webp"
+        },
+        {
+          "source": "IMG_1615.jpg",
+          "alt": "A couple sitting together above a river and suspension bridge",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/img-1615-640.webp",
+          "src1100": "assets/images/street/img-1615-1100.webp",
+          "src1800": "assets/images/street/img-1615-1800.webp"
         }
       ],
       "heroDesktop": {
@@ -363,17 +386,6 @@ window.SITE_DATA = {
           "src1800": "assets/images/landscape/dscf7975-1800.webp"
         },
         {
-          "source": "DSCF9028.jpg",
-          "alt": "Turquoise ocean waves breaking around a dark rock",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/landscape/dscf9028-640.webp",
-          "src1100": "assets/images/landscape/dscf9028-1100.webp",
-          "src1800": "assets/images/landscape/dscf9028-1800.webp"
-        },
-        {
           "source": "DSCF2256.jpg",
           "alt": "Green alpine hills with patches of late snow",
           "layout": "auto",
@@ -405,6 +417,17 @@ window.SITE_DATA = {
           "src640": "assets/images/landscape/dscf6873-2-640.webp",
           "src1100": "assets/images/landscape/dscf6873-2-1100.webp",
           "src1800": "assets/images/landscape/dscf6873-2-1800.webp"
+        },
+        {
+          "source": "DSCF6200-3.jpg",
+          "alt": "Two people sitting on a lakeside bench framed by tall trees and mountains",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/dscf6200-3-640.webp",
+          "src1100": "assets/images/street/dscf6200-3-1100.webp",
+          "src1800": "assets/images/street/dscf6200-3-1365.webp"
         }
       ],
       "heroDesktop": {
@@ -459,17 +482,6 @@ window.SITE_DATA = {
       },
       "images": [
         {
-          "source": "DSCF1046.jpg",
-          "alt": "Modern glass tower beneath dramatic clouds in Zurich",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/dscf1046-640.webp",
-          "src1100": "assets/images/street/dscf1046-1100.webp",
-          "src1800": "assets/images/street/dscf1046-1365.webp"
-        },
-        {
           "source": "DSCF0823.jpg",
           "alt": "A person in a blue coat walking past balconies and graffiti",
           "layout": "full",
@@ -479,17 +491,6 @@ window.SITE_DATA = {
           "src640": "assets/images/street/dscf0823-640.webp",
           "src1100": "assets/images/street/dscf0823-1100.webp",
           "src1800": "assets/images/street/dscf0823-1800.webp"
-        },
-        {
-          "source": "DSCF6200-3.jpg",
-          "alt": "Two people sitting on a lakeside bench framed by tall trees and mountains",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/dscf6200-3-640.webp",
-          "src1100": "assets/images/street/dscf6200-3-1100.webp",
-          "src1800": "assets/images/street/dscf6200-3-1365.webp"
         },
         {
           "source": "DSCF0813.jpg",
@@ -569,17 +570,6 @@ window.SITE_DATA = {
           "src1800": "assets/images/street/dscf2889-1800.webp"
         },
         {
-          "source": "DSCF7899-6.jpg",
-          "alt": "View across old city rooftops toward a clock tower",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/dscf7899-6-640.webp",
-          "src1100": "assets/images/street/dscf7899-6-1100.webp",
-          "src1800": "assets/images/street/dscf7899-6-1800.webp"
-        },
-        {
           "source": "DSCF9310.jpg",
           "alt": "A red scooter parked beneath a long arcade",
           "layout": "auto",
@@ -602,17 +592,6 @@ window.SITE_DATA = {
           "src1800": "assets/images/street/luzern-15-1365.webp"
         },
         {
-          "source": "IMG_1513.jpg",
-          "alt": "A steep city street leading toward a red building",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/img-1513-640.webp",
-          "src1100": "assets/images/street/img-1513-1100.webp",
-          "src1800": "assets/images/street/img-1513-1800.webp"
-        },
-        {
           "source": "IMG_1518.jpg",
           "alt": "A skateboarder performing a trick beside a wooden doorway",
           "layout": "auto",
@@ -633,17 +612,6 @@ window.SITE_DATA = {
           "src640": "assets/images/street/img-1604-640.webp",
           "src1100": "assets/images/street/img-1604-1100.webp",
           "src1800": "assets/images/street/img-1604-1800.webp"
-        },
-        {
-          "source": "IMG_1615.jpg",
-          "alt": "A couple sitting together above a river and suspension bridge",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/img-1615-640.webp",
-          "src1100": "assets/images/street/img-1615-1100.webp",
-          "src1800": "assets/images/street/img-1615-1800.webp"
         },
         {
           "source": "IMG_1584.jpg",
@@ -679,50 +647,6 @@ window.SITE_DATA = {
           "src1800": "assets/images/street/lissabon-viewpoint2-1800.webp"
         },
         {
-          "source": "IMG_2627.jpg",
-          "alt": "Reflective modern buildings seen from below",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1638,
-          "height": 2048,
-          "src640": "assets/images/street/img-2627-640.webp",
-          "src1100": "assets/images/street/img-2627-1100.webp",
-          "src1800": "assets/images/street/img-2627-1800.webp"
-        },
-        {
-          "source": "IMG_2630.jpg",
-          "alt": "A monumental tower rising above landscaped greenery",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/img-2630-640.webp",
-          "src1100": "assets/images/street/img-2630-1100.webp",
-          "src1800": "assets/images/street/img-2630-1800.webp"
-        },
-        {
-          "source": "IMG_1592.jpg",
-          "alt": "A dense hillside cityscape of colourful buildings and tiled roofs",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/img-1592-640.webp",
-          "src1100": "assets/images/street/img-1592-1100.webp",
-          "src1800": "assets/images/street/img-1592-1365.webp"
-        },
-        {
-          "source": "IMG_2632.jpg",
-          "alt": "A city tower reflected in a shallow pool at sunset",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/img-2632-640.webp",
-          "src1100": "assets/images/street/img-2632-1100.webp",
-          "src1800": "assets/images/street/img-2632-1800.webp"
-        },
-        {
           "source": "IMG_2636.jpg",
           "alt": "A pedestrian crossing a quiet plaza framed by curved architecture",
           "layout": "auto",
@@ -732,17 +656,6 @@ window.SITE_DATA = {
           "src640": "assets/images/street/img-2636-640.webp",
           "src1100": "assets/images/street/img-2636-1100.webp",
           "src1800": "assets/images/street/img-2636-1800.webp"
-        },
-        {
-          "source": "Luzern-19.jpg",
-          "alt": "A historic lakeside tower framed through decorative ironwork",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/luzern-19-640.webp",
-          "src1100": "assets/images/street/luzern-19-1100.webp",
-          "src1800": "assets/images/street/luzern-19-1800.webp"
         },
         {
           "source": "warsaw.jpg",
@@ -767,17 +680,6 @@ window.SITE_DATA = {
           "src1800": "assets/images/street/dscf4546-1365.webp"
         },
         {
-          "source": "DSCF0270.jpg",
-          "alt": "A red brick city bridge spanning a river",
-          "layout": "full",
-          "orientation": "landscape",
-          "width": 2048,
-          "height": 1365,
-          "src640": "assets/images/street/dscf0270-640.webp",
-          "src1100": "assets/images/street/dscf0270-1100.webp",
-          "src1800": "assets/images/street/dscf0270-1800.webp"
-        },
-        {
           "source": "DSCF4500.jpg",
           "alt": "Older men gathered around a chess game",
           "layout": "auto",
@@ -787,28 +689,6 @@ window.SITE_DATA = {
           "src640": "assets/images/street/dscf4500-640.webp",
           "src1100": "assets/images/street/dscf4500-1100.webp",
           "src1800": "assets/images/street/dscf4500-1800.webp"
-        },
-        {
-          "source": "DSCF4999-3.jpg",
-          "alt": "An illuminated cathedral and city streets at night",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1638,
-          "height": 2048,
-          "src640": "assets/images/street/dscf4999-3-640.webp",
-          "src1100": "assets/images/street/dscf4999-3-1100.webp",
-          "src1800": "assets/images/street/dscf4999-3-1800.webp"
-        },
-        {
-          "source": "DSCF7335-2.jpg",
-          "alt": "Street portrait of a stylish man in a grand arcade",
-          "layout": "auto",
-          "orientation": "portrait",
-          "width": 1365,
-          "height": 2048,
-          "src640": "assets/images/street/dscf7335-2-640.webp",
-          "src1100": "assets/images/street/dscf7335-2-1100.webp",
-          "src1800": "assets/images/street/dscf7335-2-1800.webp"
         }
       ],
       "heroDesktop": {
@@ -1144,6 +1024,17 @@ window.SITE_DATA = {
           "src640": "assets/images/water/dscf4816-1-640.webp",
           "src1100": "assets/images/water/dscf4816-1-1100.webp",
           "src1800": "assets/images/water/dscf4816-1-1800.webp"
+        },
+        {
+          "source": "DSCF9028.jpg",
+          "alt": "Turquoise ocean waves breaking around a dark rock",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/landscape/dscf9028-640.webp",
+          "src1100": "assets/images/landscape/dscf9028-1100.webp",
+          "src1800": "assets/images/landscape/dscf9028-1800.webp"
         }
       ],
       "heroDesktop": {
@@ -1180,6 +1071,168 @@ window.SITE_DATA = {
         "src640": "assets/images/water/dscf1492-3-640.webp",
         "src1100": "assets/images/water/dscf1492-3-1100.webp",
         "src1800": "assets/images/water/dscf1492-3-1800.webp"
+      }
+    },
+    "architecture": {
+      "title": "Architecture",
+      "description": "Built spaces, geometric forms and the character of urban landscapes.",
+      "hero": {
+        "source": "DSCF4999-3.jpg",
+        "alt": "An illuminated cathedral and city streets at night",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1638,
+        "height": 2048,
+        "src640": "assets/images/street/dscf4999-3-640.webp",
+        "src1100": "assets/images/street/dscf4999-3-1100.webp",
+        "src1800": "assets/images/street/dscf4999-3-1800.webp"
+      },
+      "images": [
+        {
+          "source": "DSCF1046.jpg",
+          "alt": "Modern glass tower beneath dramatic clouds in Zurich",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/dscf1046-640.webp",
+          "src1100": "assets/images/street/dscf1046-1100.webp",
+          "src1800": "assets/images/street/dscf1046-1365.webp"
+        },
+        {
+          "source": "DSCF7899-6.jpg",
+          "alt": "View across old city rooftops toward a clock tower",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/dscf7899-6-640.webp",
+          "src1100": "assets/images/street/dscf7899-6-1100.webp",
+          "src1800": "assets/images/street/dscf7899-6-1800.webp"
+        },
+        {
+          "source": "IMG_1513.jpg",
+          "alt": "A steep city street leading toward a red building",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/img-1513-640.webp",
+          "src1100": "assets/images/street/img-1513-1100.webp",
+          "src1800": "assets/images/street/img-1513-1800.webp"
+        },
+        {
+          "source": "IMG_2627.jpg",
+          "alt": "Reflective modern buildings seen from below",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1638,
+          "height": 2048,
+          "src640": "assets/images/street/img-2627-640.webp",
+          "src1100": "assets/images/street/img-2627-1100.webp",
+          "src1800": "assets/images/street/img-2627-1800.webp"
+        },
+        {
+          "source": "IMG_2630.jpg",
+          "alt": "A monumental tower rising above landscaped greenery",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/img-2630-640.webp",
+          "src1100": "assets/images/street/img-2630-1100.webp",
+          "src1800": "assets/images/street/img-2630-1800.webp"
+        },
+        {
+          "source": "IMG_1592.jpg",
+          "alt": "A dense hillside cityscape of colourful buildings and tiled roofs",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/img-1592-640.webp",
+          "src1100": "assets/images/street/img-1592-1100.webp",
+          "src1800": "assets/images/street/img-1592-1365.webp"
+        },
+        {
+          "source": "IMG_2632.jpg",
+          "alt": "A city tower reflected in a shallow pool at sunset",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/img-2632-640.webp",
+          "src1100": "assets/images/street/img-2632-1100.webp",
+          "src1800": "assets/images/street/img-2632-1800.webp"
+        },
+        {
+          "source": "Luzern-19.jpg",
+          "alt": "A historic lakeside tower framed through decorative ironwork",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1365,
+          "height": 2048,
+          "src640": "assets/images/street/luzern-19-640.webp",
+          "src1100": "assets/images/street/luzern-19-1100.webp",
+          "src1800": "assets/images/street/luzern-19-1800.webp"
+        },
+        {
+          "source": "DSCF0270.jpg",
+          "alt": "A red brick city bridge spanning a river",
+          "layout": "full",
+          "orientation": "landscape",
+          "width": 2048,
+          "height": 1365,
+          "src640": "assets/images/street/dscf0270-640.webp",
+          "src1100": "assets/images/street/dscf0270-1100.webp",
+          "src1800": "assets/images/street/dscf0270-1800.webp"
+        },
+        {
+          "source": "DSCF4999-3.jpg",
+          "alt": "An illuminated cathedral and city streets at night",
+          "layout": "auto",
+          "orientation": "portrait",
+          "width": 1638,
+          "height": 2048,
+          "src640": "assets/images/street/dscf4999-3-640.webp",
+          "src1100": "assets/images/street/dscf4999-3-1100.webp",
+          "src1800": "assets/images/street/dscf4999-3-1800.webp"
+        }
+      ],
+      "heroDesktop": {
+        "source": "DSCF4999-3.jpg",
+        "alt": "An illuminated cathedral and city streets at night",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1638,
+        "height": 2048,
+        "src640": "assets/images/street/dscf4999-3-640.webp",
+        "src1100": "assets/images/street/dscf4999-3-1100.webp",
+        "src1800": "assets/images/street/dscf4999-3-1800.webp"
+      },
+      "heroMobile": {
+        "source": "DSCF4999-3.jpg",
+        "alt": "An illuminated cathedral and city streets at night",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1638,
+        "height": 2048,
+        "src640": "assets/images/street/dscf4999-3-640.webp",
+        "src1100": "assets/images/street/dscf4999-3-1100.webp",
+        "src1800": "assets/images/street/dscf4999-3-1800.webp"
+      },
+      "heroPositionDesktop": "center",
+      "heroPositionMobile": "center",
+      "cover": {
+        "source": "DSCF1046.jpg",
+        "alt": "Modern glass tower beneath dramatic clouds in Zurich",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1365,
+        "height": 2048,
+        "src640": "assets/images/street/dscf1046-640.webp",
+        "src1100": "assets/images/street/dscf1046-1100.webp",
+        "src1800": "assets/images/street/dscf1046-1365.webp"
       }
     }
   }
