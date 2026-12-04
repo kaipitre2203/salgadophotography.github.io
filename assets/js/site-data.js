@@ -260,15 +260,15 @@ window.SITE_DATA = {
       "heroPositionDesktop": "center 38%",
       "heroPositionMobile": "center 35%",
       "cover": {
-        "source": "DSCF7337-2.jpg",
-        "alt": "Street portrait of a person with a bright blue scarf holding a longboard",
-        "layout": "auto",
+        "source": "000095280008.jpg",
+        "alt": "Portrait of a woman on a red sports court",
+        "layout": "full",
         "orientation": "portrait",
-        "width": 1365,
+        "width": 1357,
         "height": 2048,
-        "src640": "assets/images/people/dscf7337-2-640.webp",
-        "src1100": "assets/images/people/dscf7337-2-1100.webp",
-        "src1800": "assets/images/people/dscf7337-2-1365.webp"
+        "src640": "assets/images/people/000095280008-640.webp",
+        "src1100": "assets/images/people/000095280008-1100.webp",
+        "src1800": "assets/images/people/000095280008-1800.webp"
       }
     },
     "landscape": {
@@ -455,15 +455,15 @@ window.SITE_DATA = {
       "heroPositionDesktop": "center",
       "heroPositionMobile": "center",
       "cover": {
-        "source": "DSCF2459.jpg",
-        "alt": "A hiker facing snow-covered mountain peaks above a flower meadow",
-        "layout": "auto",
+        "source": "35E54A18-6050-47F4-A1AA-0DB2DE00106E.jpg",
+        "alt": "A person standing beside a mountain lake at sunrise",
+        "layout": "full",
         "orientation": "portrait",
-        "width": 1365,
-        "height": 2048,
-        "src640": "assets/images/landscape/dscf2459-640.webp",
-        "src1100": "assets/images/landscape/dscf2459-1100.webp",
-        "src1800": "assets/images/landscape/dscf2459-1800.webp"
+        "width": 1284,
+        "height": 1926,
+        "src640": "assets/images/landscape/35e54a18-6050-47f4-a1aa-0db2de00106e-640.webp",
+        "src1100": "assets/images/landscape/35e54a18-6050-47f4-a1aa-0db2de00106e-1100.webp",
+        "src1800": "assets/images/landscape/35e54a18-6050-47f4-a1aa-0db2de00106e-1800.webp"
       }
     },
     "street": {
@@ -716,15 +716,15 @@ window.SITE_DATA = {
       "heroPositionDesktop": "center",
       "heroPositionMobile": "center",
       "cover": {
-        "source": "DSCF1046.jpg",
-        "alt": "Modern glass tower beneath dramatic clouds in Zurich",
+        "source": "DSCF2889.jpg",
+        "alt": "A skateboarder performing a trick before a yellow facade",
         "layout": "auto",
         "orientation": "portrait",
         "width": 1365,
         "height": 2048,
-        "src640": "assets/images/street/dscf1046-640.webp",
-        "src1100": "assets/images/street/dscf1046-1100.webp",
-        "src1800": "assets/images/street/dscf1046-1365.webp"
+        "src640": "assets/images/street/dscf2889-640.webp",
+        "src1100": "assets/images/street/dscf2889-1100.webp",
+        "src1800": "assets/images/street/dscf2889-1800.webp"
       }
     },
     "wildlife": {
@@ -911,15 +911,15 @@ window.SITE_DATA = {
       "heroPositionDesktop": "center",
       "heroPositionMobile": "center",
       "cover": {
-        "source": "elephant.jpg",
-        "alt": "An elephant walking directly toward the camera on a dirt road",
-        "layout": "full",
+        "source": "DSCF4049-Topaz-Sharpen-Strong-Denoise.jpg",
+        "alt": "A cheetah standing on a sunlit road",
+        "layout": "auto",
         "orientation": "portrait",
-        "width": 1365,
+        "width": 1501,
         "height": 2048,
-        "src640": "assets/images/wildlife/elephant-640.webp",
-        "src1100": "assets/images/wildlife/elephant-1100.webp",
-        "src1800": "assets/images/wildlife/elephant-1800.webp"
+        "src640": "assets/images/wildlife/dscf4049-topaz-sharpen-strong-denoise-640.webp",
+        "src1100": "assets/images/wildlife/dscf4049-topaz-sharpen-strong-denoise-1100.webp",
+        "src1800": "assets/images/wildlife/dscf4049-topaz-sharpen-strong-denoise-1800.webp"
       }
     },
     "water": {
@@ -1062,15 +1062,15 @@ window.SITE_DATA = {
       "heroPositionDesktop": "center",
       "heroPositionMobile": "center",
       "cover": {
-        "source": "DSCF1492-3.jpg",
-        "alt": "Abstract long-exposure swirl of turquoise ocean water",
-        "layout": "full",
-        "orientation": "landscape",
-        "width": 2048,
-        "height": 1365,
-        "src640": "assets/images/water/dscf1492-3-640.webp",
-        "src1100": "assets/images/water/dscf1492-3-1100.webp",
-        "src1800": "assets/images/water/dscf1492-3-1800.webp"
+        "source": "DSCF5286.jpg",
+        "alt": "Long-exposure study of pale blue waves and flowing water",
+        "layout": "auto",
+        "orientation": "portrait",
+        "width": 1365,
+        "height": 2048,
+        "src640": "assets/images/water/dscf5286-640.webp",
+        "src1100": "assets/images/water/dscf5286-1100.webp",
+        "src1800": "assets/images/water/dscf5286-1365.webp"
       }
     },
     "architecture": {
