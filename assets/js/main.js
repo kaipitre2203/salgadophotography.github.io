@@ -7,12 +7,6 @@
   const qsa = (s, root = document) => [...root.querySelectorAll(s)];
   const imgSet = (img) => `${img.src640} 640w, ${img.src1100} 1100w, ${img.src1800} ${img.src1800Width || 1800}w`;
   const bg = (img, size = '1800') => `url("${new URL(img[`src${size}`] || img.src1800, document.baseURI).href}")`;
-  const setResponsiveHero = (el, desktop, mobile, desktopPosition = 'center', mobilePosition = 'center') => {
-    el.style.setProperty('--hero-desktop', bg(desktop));
-    el.style.setProperty('--hero-mobile', bg(mobile));
-    el.style.setProperty('--hero-position-desktop', desktopPosition);
-    el.style.setProperty('--hero-position-mobile', mobilePosition);
-  };
 
   qsa('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
@@ -112,8 +106,6 @@
     setCurrentNav(category);
     qs('[data-gallery-title]').textContent = cat.title;
     qs('[data-gallery-description]').textContent = cat.description;
-    const heroMedia = qs('[data-gallery-hero-media]');
-    setResponsiveHero(heroMedia, cat.heroDesktop, cat.heroMobile, cat.heroPositionDesktop, cat.heroPositionMobile);
     // Keep all selected photographs in the gallery, including the cover image.
     // The People gallery opens with a balanced two-image composition:
     // the autumn-leaf portrait stays in its original landscape format, while
