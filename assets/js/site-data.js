@@ -3,34 +3,34 @@ window.SITE_DATA = {
     "name": "Kai Salgado Photography",
     "shortName": "KSP",
     "title": "Kai Salgado Photography",
-    "tagline": "People, places and the moments in between.",
+    "tagline": "People. Places. Nature. Everyday life.",
     "location": "Bern, Switzerland",
     "email": "salgado.photography@yahoo.com",
     "instagram": "https://www.instagram.com/pitre.sgd.visuals/",
     "linkedin": "",
     "about": [
-      "Hallo und herzlich willkommen auf meiner Website!",
-      "Mein Name ist Kai Pitre Salgado. Ich bin 29 Jahre alt, lebe in Bern und Fotografie ist meine grösste Leidenschaft.",
-      "Für mich ist Fotografie eine der schönsten Formen des Ausdrucks. Sie ermöglicht es uns, Kunst zu schaffen, Erinnerungen zu bewahren, unsere persönliche Sicht auf die Welt zu zeigen und festzuhalten, wie sich das Leben im Laufe der Zeit verändert. Bilder können Geschichten, Emotionen und Perspektiven sichtbar machen – oft auf eine Weise, die sich mit Worten nur schwer ausdrücken lässt.",
-      "Beim Fotografieren versuche ich, mich dem Gefühl eines bestimmten Moments so weit wie möglich anzunähern. Ein Bild kann die Geräusche einer Umgebung, die Wärme der Sonne, eine leichte Brise, einen vertrauten Geruch oder die Bewegung einer Situation nicht vollständig festhalten. Trotzdem kann es für mich etwas von dieser Atmosphäre bewahren. Manchmal genügt ein einzelnes Bild, um Erinnerungen an einen Ort, eine Begegnung oder ein bestimmtes Gefühl wieder lebendig werden zu lassen.",
-      "Die Bilder auf dieser Website zeigen, was mich an der Fotografie besonders fasziniert: natürliche Begegnungen, ausdrucksstarke Menschen, besondere Lichtstimmungen, spontane Situationen und kleine Details, die im Alltag leicht übersehen werden. Ich fotografiere gerne offen und aufmerksam und lasse einer Situation genügend Raum, damit persönliche und authentische Aufnahmen entstehen können.",
-      "Mein besonderer Fokus liegt auf der Zusammenarbeit mit lokalen Unternehmen, Restaurants, Cafés und kleineren Betrieben, die professionelles und glaubwürdiges Bildmaterial für ihre Website, ihre Social-Media-Kanäle oder ihren gesamten visuellen Auftritt benötigen. Dabei möchte ich nicht nur Produkte oder Räume zeigen, sondern auch die Menschen, die Atmosphäre und die Details, die einen Betrieb unverwechselbar machen. Gemeinsam sollen Bilder entstehen, die zum Charakter des Unternehmens passen und seinen Auftritt persönlich, hochwertig und authentisch unterstützen.",
-      "Bei meinen Angeboten lege ich Wert auf eine faire und transparente Preisgestaltung. Meine Preise sollen meinen aktuellen Fähigkeiten, dem tatsächlichen Arbeitsaufwand und der Qualität meiner Arbeit gerecht werden. Gleichzeitig ist es mir wichtig, fotografische Leistungen nicht unter ihrem Wert anzubieten und damit zu einer gesunden und respektvollen Preiskultur innerhalb der Fotografie beizutragen.",
-      "Darüber hinaus interessiere ich mich ausdrücklich für vielfältige fotografische Aufgaben – beispielsweise Veranstaltungen, Reportagen, Portraits, 1:1-Outdoor-Shootings sowie Projekte für Organisationen und Institutionen. Ein klares Interesse gilt auch der Zusammenarbeit mit Schweizer Tourismusbüros und Tourismusorganisationen, die eigenes Bildmaterial für Destinationen, Kampagnen oder ihre digitale Kommunikation benötigen. Je nach Projekt kann ich solche Aufträge sowohl innerhalb der Schweiz als auch im Ausland umsetzen.",
-      "Meine Erfahrungen in der Street-, Landschafts- und Wildlife-Fotografie haben meinen Blick für unterschiedliche Orte, natürliche Situationen, besondere Lichtstimmungen und oft übersehene Details geprägt. Diese Perspektive möchte ich flexibel in verschiedenste Aufträge einbringen. Gleichzeitig bin ich offen für neue Ideen und Aufgaben, die nicht eindeutig in eine einzelne Kategorie passen.",
-      "Mein Ausgangspunkt ist Bern, und besonders gerne arbeite ich mit Unternehmen und Menschen aus der Region zusammen. Für passende Projekte bin ich jedoch in der ganzen Schweiz und bei Bedarf auch international verfügbar.",
-      "Ich freue mich darauf, von dir oder euch zu hören.",
+      "Hello, and welcome to my website!",
+      "My name is Kai Pitre Salgado. I’m 29, I live in Bern, and photography is my greatest passion.",
+      "To me, photography is one of the most beautiful forms of expression. It lets us make art, preserve memories, share our own view of the world and record how life changes over time. Images can bring stories, emotions and perspectives to life in ways that are often hard to put into words.",
+      "When I take a photograph, I try to get as close as I can to how that moment felt. A photograph can never fully capture the sounds around me, the warmth of the sun, a light breeze, a familiar smell or the movement of a scene. Even so, it can hold on to some of that atmosphere. Sometimes a single image is enough to bring back the memory of a place, an encounter or a feeling.",
+      "The photographs on this site show what draws me to photography: unposed encounters, expressive people, distinctive light, spontaneous moments and small details that are easy to miss in everyday life. I approach each scene with an open mind and a watchful eye, giving it room to unfold so the photographs can feel personal and genuine.",
+      "I especially enjoy working with local businesses, restaurants, cafés and small businesses that need professional, authentic photographs for their websites, social media or overall visual identity. Alongside products and spaces, I want to show the people, atmosphere and details that make each business distinctive. Together, we can create photographs that reflect the character of the business and help it present itself in a personal, polished and authentic way.",
+      "I believe in fair and transparent pricing. My rates reflect my current skills, the work involved and the quality I deliver. I also believe in charging what photography is worth and contributing to a healthy, respectful approach to pricing in the profession.",
+      "I’m keen to take on a wide range of assignments, including events, documentary work, portraits, one-on-one outdoor shoots and projects for organisations and institutions. I’m particularly interested in working with Swiss tourism offices and organisations that need original images for destinations, campaigns or digital communications. Depending on the project, I can take on these assignments in Switzerland or abroad.",
+      "My experience in street, landscape and wildlife photography has shaped the way I notice different places, unposed moments, distinctive light and details that often go overlooked. I want to bring that perspective to a wide range of assignments. I’m also open to new ideas and projects that don’t fit neatly into a single category.",
+      "I’m based in Bern and especially enjoy working with local people and businesses. For the right projects, I’m available throughout Switzerland and internationally when needed.",
+      "I look forward to hearing from you, whether you’re getting in touch on your own or as part of a group.",
       "Kai"
     ],
     "instagramHandle": "@pitre.sgd.visuals",
     "aboutImage": {
-      "source": "Hochzeit-87.jpg",
-      "alt": "Portrait of Kai Pitre Salgado at an outdoor event",
-      "width": 1365,
-      "height": 2048,
-      "src640": "assets/images/about/kai-about-640.webp",
-      "src1100": "assets/images/about/kai-about-1100.webp",
-      "src1800": "assets/images/about/kai-about-1365.webp"
+      "source": "BA8E56DF-B3D3-486E-827D-901E3C40F548_1_105_c.webp",
+      "alt": "Portrait of Kai Pitre Salgado",
+      "width": 724,
+      "height": 1086,
+      "src640": "assets/images/about/kai-pitre-salgado-640.webp",
+      "src1100": "assets/images/about/kai-pitre-salgado-724.webp",
+      "src1800": "assets/images/about/kai-pitre-salgado-724.webp"
     },
     "phone": "+41 76 232 05 78"
   },
@@ -46,7 +46,7 @@ window.SITE_DATA = {
   "categories": {
     "people": {
       "title": "People",
-      "description": "Portraits, relationships and moments of connection.",
+      "description": "Portraits and candid moments.",
       "hero": {
         "source": "DSCF7337-2.jpg",
         "alt": "Street portrait of a person with a bright blue scarf holding a longboard",
@@ -298,7 +298,7 @@ window.SITE_DATA = {
     },
     "landscape": {
       "title": "Landscape",
-      "description": "Open spaces, changing weather and the scale of the natural world.",
+      "description": "Mountains, lakes and open spaces.",
       "hero": {
         "source": "DSCF7975.jpg",
         "alt": "Rocky sea cliffs framed by soft coastal flowers",
@@ -505,7 +505,7 @@ window.SITE_DATA = {
     },
     "street": {
       "title": "Street",
-      "description": "Urban rhythm, architecture and spontaneous encounters.",
+      "description": "Street scenes and city life.",
       "hero": {
         "source": "IMG_1518.jpg",
         "alt": "A skateboarder performing a trick beside a wooden doorway",
@@ -802,7 +802,7 @@ window.SITE_DATA = {
     },
     "wildlife": {
       "title": "Wildlife",
-      "description": "Animals observed across habitats, from intimate detail to open landscape.",
+      "description": "Wild animals and their habitats.",
       "hero": {
         "source": "DSCF4049-Topaz-Sharpen-Strong-Denoise.jpg",
         "alt": "A cheetah standing on a sunlit road",
@@ -997,7 +997,7 @@ window.SITE_DATA = {
     },
     "water": {
       "title": "Water",
-      "description": "Movement, texture and light across water.",
+      "description": "Water, waves and reflections.",
       "hero": {
         "source": "DSCF1492-3.jpg",
         "alt": "Abstract long-exposure swirl of turquoise ocean water",
@@ -1148,7 +1148,7 @@ window.SITE_DATA = {
     },
     "architecture": {
       "title": "Architecture",
-      "description": "Built spaces, geometric forms and the character of urban landscapes.",
+      "description": "Buildings, bridges and cityscapes.",
       "hero": {
         "source": "DSCF1046.jpg",
         "alt": "Modern glass tower beneath dramatic clouds in Zurich",
@@ -1370,7 +1370,7 @@ window.SITE_DATA = {
     },
     "food": {
       "title": "Food & Drink",
-      "description": "Food, coffee and the people and details behind them.",
+      "description": "Food, coffee and restaurants.",
       "hero": {
         "source": "DSCF4119.jpg",
         "alt": "A baker caramelising the tops of pastries with a heated iron",
