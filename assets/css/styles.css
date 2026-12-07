@@ -121,7 +121,7 @@ img { max-width: 100%; display: block; }
 .lightbox__arrow { border: 0; background: transparent; font-size: 38px; cursor: pointer; padding: 20px; }
 
 .text-page { padding: calc(var(--header-h) + clamp(60px, 8vw, 120px)) var(--page-pad) clamp(90px, 12vw, 180px); }
-.text-page__intro { display: grid; grid-template-columns: 1fr 2fr; margin-bottom: clamp(70px, 11vw, 170px); }
+.text-page__intro { display: grid; grid-template-columns: 1fr; margin-bottom: clamp(70px, 11vw, 170px); }
 .text-page__intro h1 { margin: 0; font-size: clamp(64px, 10vw, 155px); line-height: .84; letter-spacing: -.06em; font-weight: 500; }
 .about-layout { display: grid; grid-template-columns: minmax(280px,.78fr) minmax(0,1.22fr); gap: clamp(48px, 7vw, 130px); align-items: start; }
 .about-layout__image { position: sticky; top: calc(var(--header-h) + 32px); aspect-ratio: 2/3; max-width: 520px; width: 100%; background-position: center; }
@@ -408,10 +408,6 @@ img { max-width: 100%; display: block; }
 
 /* V6: one-line desktop About heading and a balanced People opening row */
 @media (min-width: 1101px) {
-  .page-text .text-page__intro {
-    grid-template-columns: minmax(120px, .55fr) minmax(0, 4fr);
-    column-gap: clamp(24px, 4vw, 72px);
-  }
   .page-text .text-page__intro h1 {
     white-space: nowrap;
     font-size: clamp(58px, 7.4vw, 118px);
