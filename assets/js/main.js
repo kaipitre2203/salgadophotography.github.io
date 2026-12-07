@@ -6,7 +6,7 @@
   const qs = (s, root = document) => root.querySelector(s);
   const qsa = (s, root = document) => [...root.querySelectorAll(s)];
   const imgSet = (img) => `${img.src640} 640w, ${img.src1100} 1100w, ${img.src1800} ${img.src1800Width || 1800}w`;
-  const bg = (img, size = '1800') => `url("${img[`src${size}`] || img.src1800}")`;
+  const bg = (img, size = '1800') => `url("${new URL(img[`src${size}`] || img.src1800, document.baseURI).href}")`;
   const setResponsiveHero = (el, desktop, mobile, desktopPosition = 'center', mobilePosition = 'center') => {
     el.style.setProperty('--hero-desktop', bg(desktop));
     el.style.setProperty('--hero-mobile', bg(mobile));
