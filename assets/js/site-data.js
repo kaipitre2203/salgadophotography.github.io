@@ -18,7 +18,6 @@ window.SITE_DATA = {
       "I believe in fair and transparent pricing. My rates reflect my current skills, the work involved and the quality I deliver. I also believe in charging what photography is worth and contributing to a healthy, respectful approach to pricing in the profession.",
       "I’m keen to take on a wide range of assignments, including events, documentary work, portraits, one-on-one outdoor shoots and projects for organisations and institutions. I’m particularly interested in working with Swiss tourism offices and organisations that need original images for destinations, campaigns or digital communications. Depending on the project, I can take on these assignments in Switzerland or abroad.",
       "My experience in street, landscape and wildlife photography has shaped the way I notice different places, unposed moments, distinctive light and details that often go overlooked. I want to bring that perspective to a wide range of assignments. I’m also open to new ideas and projects that don’t fit neatly into a single category.",
-      "I’m based in Bern and especially enjoy working with local people and businesses. For the right projects, I’m available throughout Switzerland and internationally when needed.",
       "Get in touch. I’d be delighted to hear from you.",
       "Kai"
     ],
