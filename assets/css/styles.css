@@ -540,9 +540,9 @@ img { max-width: 100%; display: block; }
 .about-layout { display: flow-root; }
 .about-layout__image {
   position: static;
-  float: left;
+  float: right;
   width: min(32%, 210px);
-  margin: 0 clamp(14px, 2.5vw, 28px) 10px 0;
+  margin: 0 0 10px clamp(14px, 2.5vw, 28px);
 }
 .about-layout__copy p { font-size: 16px; line-height: 1.6; margin-bottom: 1.2em; }
 .about-layout__copy p:first-child { font-size: clamp(24px, 3vw, 36px); }

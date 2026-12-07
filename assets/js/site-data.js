@@ -24,13 +24,13 @@ window.SITE_DATA = {
     ],
     "instagramHandle": "@pitre.sgd.visuals",
     "aboutImage": {
-      "source": "BA8E56DF-B3D3-486E-827D-901E3C40F548_1_105_c.webp",
-      "alt": "Portrait of Kai Pitre Salgado",
-      "width": 724,
-      "height": 1086,
-      "src640": "assets/images/about/kai-pitre-salgado-640.webp",
-      "src1100": "assets/images/about/kai-pitre-salgado-724.webp",
-      "src1800": "assets/images/about/kai-pitre-salgado-724.webp"
+      "source": "DSCF0319.JPG",
+      "alt": "Kai Pitre Salgado smiling in a dark hood",
+      "width": 1800,
+      "height": 2700,
+      "src640": "assets/images/about/dscf0319-640.webp",
+      "src1100": "assets/images/about/dscf0319-1100.webp",
+      "src1800": "assets/images/about/dscf0319-1800.webp"
     },
     "phone": "+41 76 232 05 78"
   },
