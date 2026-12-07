@@ -1,0 +1,71 @@
+/* The biography shares one reading edge from the title to the signature. */
+.text-page {
+  --biography-width: 46rem;
+  --portrait-accent: #dfb99e;
+  padding-top: calc(var(--header-h) + clamp(24px, 4vw, 64px));
+}
+.text-page__intro, .about-layout { max-width: var(--biography-width); }
+.text-page__intro {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: clamp(14px, 2vw, 26px);
+  gap: 8px;
+  margin-bottom: clamp(16px, 2.5vw, 32px);
+}
+.text-page__intro .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--portrait-accent);
+  font-size: 11px;
+  letter-spacing: .16em;
+  margin: 0;
+}
+.text-page__intro .eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+}
+.page-text .text-page__intro h1 {
+  font: normal clamp(40px, 7.1vw, 86px)/1.04 Georgia, "Times New Roman", serif !important;
+  letter-spacing: -.055em;
+}
+.text-page__intro h1 em { font-weight: normal; }
+.about-layout__image {
+  width: min(32%, 210px);
+  margin-left: clamp(16px, 3vw, 32px);
+}
+.about-layout__copy p {
+  color: #dedbd5;
+  font-size: clamp(16px, 1.35vw, 18px);
+  line-height: 1.66;
+  margin-bottom: 1.05em;
+}
+.about-layout__copy p:first-child {
+  color: var(--text);
+  font: normal clamp(23px, 3vw, 34px)/1.18 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+  margin: 0 0 .65em;
+}
+.about-layout__copy p:last-of-type {
+  font: italic 32px/1.2 Georgia, "Times New Roman", serif;
+  color: var(--portrait-accent);
+}
+.about-layout__meta {
+  margin-top: 24px;
+  padding-top: 16px;
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+.about-contact {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-block: 8px 4px;
+  border-bottom: 1px solid var(--portrait-accent);
+}
+.about-contact:hover, .about-contact:focus-visible { color: var(--portrait-accent); }
+@media (max-width: 760px) {
+  .text-page { padding-top: calc(var(--header-h) + 22px); }
+  .text-page__intro { padding-bottom: 12px; margin-bottom: 14px; }
+}
